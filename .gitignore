@@ -1,0 +1,24 @@
+# Private Kubernetes authentication credentials
+*.local.yaml
+*.pem
+*.key
+
+# Downloaded binaries
+bin/
+docs/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+.DS_Store
+node_modules/
+dist/
+
+# Project-local forwarding state and logs
+.runtime/
+test_01.ts
+index_backup.ts
+aws_local/
+*.sh

@@ -1,0 +1,47 @@
+{
+  "name": "ts_rock_paper_scissors_game",
+  "version": "1.0.0",
+  "description": "TypeScript rock paper scissors game",
+  "keywords": [
+    "typeScript",
+    "game",
+    "rock",
+    "paper",
+    "scissors",
+    "tsc",
+    "tsx"
+  ],
+  "license": "ISC",
+  "author": "Hua Chen",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "ts_rock_paper_scissors_game": "./dist/index.js",
+    "rps_game": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "batch": "node dist/batch.js",
+    "build-dev": "tsc",
+    "build": "tsc --noEmit && esbuild src/index.ts --bundle --packages=external --platform=node --format=esm --target=node24 --outdir=dist",
+"build:file": "tsc --noEmit && esbuild --bundle --packages=external --platform=node --format=esm --target=node24 --outdir=dist",
+    "example": "npm run build:file -- ./src/test_01.ts",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/prompt-sync": "^4.2.3",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
